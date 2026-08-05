@@ -1,16 +1,19 @@
-## Hi there 👋
+# Biaani D. Delfín García
 
-<!--
-**BiaaniDG/BiaaniDG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechatronics Engineer and M.Sc. in Advanced Technologies
 
-Here are some ideas to get you started:
+I work on computer vision, sensor data fusion, and deploying real time algorithms on embedded systems. My experience covers both research and practical applications, from driver monitoring systems to vision based inspection.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack & Tools
+* Python
+* OpenCV, MediaPipe, NumPy
+* Raspberry Pi, Sensor Fusion (EEG, HR, EDA)
+* SolidWorks
+
+### Research & Work
+* **IEEE Publication (2025):** Biomarkers for Stress and Sleepless Evaluation.
+* Real time monitoring systems integrating computer vision and biosensors.
+* Vision algorithms for industrial application.
+
+### Contact
+* **LinkedIn:** [Biaani D. Delfín García](https://www.linkedin.com/in/biaanidg)
